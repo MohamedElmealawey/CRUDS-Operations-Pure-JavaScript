@@ -92,7 +92,7 @@ function showData(){
 
     for(var i=0;i<dataPro.length;i++){
         table+=`
-            <tr>
+            <tr>    
                 <td>${i+1}</td>
                 <td>${dataPro[i].title}</td>
                 <td>${dataPro[i].price}</td>
